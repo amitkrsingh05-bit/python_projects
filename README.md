@@ -1,4 +1,4 @@
-# Python
+# <img src="https://github.com/amitkrsingh05-bit/amitkrsingh05/blob/main/assets/icons/python.svg" height="50" />Python
 
 ## Projects
 *
