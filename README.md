@@ -1,4 +1,4 @@
-# Excel Data Analysis
+# Python
 
 ## Projects
 *
@@ -6,9 +6,10 @@
 *
 
 ## Tools Used
-* MS-Exel
-* Pivot
-* Formulas
+* Python 3.14
+* My SQL
+* Numpy
+* Pandas
 
 ## Data
 *
