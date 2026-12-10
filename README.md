@@ -1,7 +1,9 @@
 # <img src="https://github.com/amitkrsingh05-bit/amitkrsingh05/blob/main/assets/icons/python.svg" height="50" />Python
 
 ## Projects
-Retail Sales Data Analysis
+[Retail_Sales_Data_Analysis](https://github.com/amitkrsingh05-bit/python_projects/blob/main/Retail_Sales_Data_Analysis.ipynb)</br>
+Exploratory Data Analysis (EDA) Using Python, NumPy & Pandas</br>
+<i>Exploratory Data Analysis (EDA) is one of the most important skills for a Data Analyst. It is the process of examining, cleaning, summarizing and visualizing data to discover patterns, trends, relationships and business insights before building reports or predictive models.</i>
 
 ## Tools Used
 * Python 3.14
