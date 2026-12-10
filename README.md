@@ -1,9 +1,7 @@
 # <img src="https://github.com/amitkrsingh05-bit/amitkrsingh05/blob/main/assets/icons/python.svg" height="50" />Python
 
 ## Projects
-[Retail_Sales_Data_Analysis](https://github.com/amitkrsingh05-bit/python_projects/blob/main/Retail_Sales_Data_Analysis.ipynb)</br>
-Exploratory Data Analysis (EDA) Using Python, NumPy & Pandas</br>
-<i>Exploratory Data Analysis (EDA) is one of the most important skills for a Data Analyst. It is the process of examining, cleaning, summarizing and visualizing data to discover patterns, trends, relationships and business insights before building reports or predictive models.</i>
+Retail Sales Data Analysis
 
 ## Tools Used
 * Python 3.14
@@ -17,6 +15,9 @@ Sales Data.xlsx
 
 
 ## Retail Sales Data Analysis <span id="py_p1"></span>
+Exploratory Data Analysis (EDA) Using Python, NumPy & Pandas</br>
+<i>Exploratory Data Analysis (EDA) is one of the most important skills for a Data Analyst. It is the process of examining, cleaning, summarizing and visualizing data to discover patterns, trends, relationships and business insights before building reports or predictive models.</i>
+### Source File: [Retail_Sales_Data_Analysis.ipynb](https://github.com/amitkrsingh05-bit/python_projects/blob/main/Retail_Sales_Data_Analysis.ipynb)
 ### EDA overview
 Total orders: <b>1000</b><br>
 Gross Sales (INR): <b>₹6.24 Cr</b><br>
